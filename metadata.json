@@ -1,0 +1,6 @@
+{
+  "name": "옌타이 4박 5일 효도여행 가이드",
+  "description": "80세 장모님과 5인 가족을 위한 2027년 1월 중국 옌타이 실내 위주 초여유 효도여행 모바일 가이드 앱 (실시간 날씨, 동선 지도, 고덕 지도 연동, 중국어 큰글씨 카드, 단일 HTML 저장)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
